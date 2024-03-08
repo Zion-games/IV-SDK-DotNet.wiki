@@ -42,3 +42,4 @@ here is an example:
                     IVGame.Console.ExecuteCommand("Command1");
                 });
 ```
+when you will execute by writing command2 you will see that command 1 also was executed 
