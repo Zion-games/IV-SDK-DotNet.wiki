@@ -31,7 +31,8 @@ here is an example:
 9.	ExecuteCommand(string name): A method that executes a command in the console. It takes the name of the command to execute.
 <br>
 here is an example:
-```
+
+```[cpp]
             IVGame.Console.RegisterCommand(this, "Command1", 
                 (string[] args) => { 
                     IVGame.Console.PrintWarning("this is command1"); 
