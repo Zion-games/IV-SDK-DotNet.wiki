@@ -43,7 +43,7 @@ when ever you want set variable, get data, or other things that must run before 
 2.	**Uninitialize**: This event is raised when the script is about to be uninitialized. It is subscribed to the Main_Uninitialize method in the Main class.
 3.	**Tick**: This event is raised every frame update. It is subscribed to the Main_Tick method in the Main class.
 4.	**KeyDown**: This event is raised when a key is pressed down. It is subscribed to the Main_KeyDown method in the Main class.
-5.	**ProcessAutomobile**: This event is raised when get in Vehicle. It is subscribed to the Main_ProcessAutomobile method in the Main class.
+5.	**ProcessAutomobile**: This event is give you detail when you enter a vhiecle. It is subscribed to the Main_ProcessAutomobile method in the Main class.
 6.	**ProcessCamera**: This event is raised when processing the camera. It is subscribed to the Main_ProcessCamera method in the Main class.
 7.	**ScriptCommandReceived**: This event is raised when a script command is received. It is subscribed to the Main_ScriptCommandReceived method in the Main class.
 8.	**Drawing**: This event is raised when drawing on the screen. It is subscribed to the Main_Drawing method in the Main class.
