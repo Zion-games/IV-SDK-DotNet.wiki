@@ -37,13 +37,13 @@ public Main()
 ```
 
 
-1.	Initialized: This event is raised when the script is initialized. It is subscribed to the Main_Initialized method in the Main class.
-2.	Uninitialize: This event is raised when the script is about to be uninitialized. It is subscribed to the Main_Uninitialize method in the Main class.
-3.	Tick: This event is raised every frame update. It is subscribed to the Main_Tick method in the Main class.
-4.	KeyDown: This event is raised when a key is pressed down. It is subscribed to the Main_KeyDown method in the Main class.
-5.	ProcessAutomobile: This event is raised when processing an automobile (probably a vheical). It is subscribed to the Main_ProcessAutomobile method in the Main class.
-6.	ProcessCamera: This event is raised when processing the camera. It is subscribed to the Main_ProcessCamera method in the Main class.
-7.	ScriptCommandReceived: This event is raised when a script command is received. It is subscribed to the Main_ScriptCommandReceived method in the Main class.
-8.	Drawing: This event is raised when drawing on the screen. It is subscribed to the Main_Drawing method in the Main class.
-9.	OnFirstD3D9Frame: This event is raised when the first D3D9 frame is rendered. It is subscribed to the Main_OnFirstD3D9Frame method in the Main class.
-10.	WaitTick: This event is raised at regular intervals defined by the WaitTickInterval property. It is subscribed to the Main_WaitTick method in the Main class.
+1.	**Initialized**: This event is raised when the script is initialized. It is subscribed to the Main_Initialized method in the Main class.
+2.	**Uninitialize**: This event is raised when the script is about to be uninitialized. It is subscribed to the Main_Uninitialize method in the Main class.
+3.	**Tick**: This event is raised every frame update. It is subscribed to the Main_Tick method in the Main class.
+4.	**KeyDown**: This event is raised when a key is pressed down. It is subscribed to the Main_KeyDown method in the Main class.
+5.	**ProcessAutomobile**: This event is raised when get in Vehicle. It is subscribed to the Main_ProcessAutomobile method in the Main class.
+6.	**ProcessCamera**: This event is raised when processing the camera. It is subscribed to the Main_ProcessCamera method in the Main class.
+7.	**ScriptCommandReceived**: This event is raised when a script command is received. It is subscribed to the Main_ScriptCommandReceived method in the Main class.
+8.	**Drawing**: This event is raised when drawing on the screen. It is subscribed to the Main_Drawing method in the Main class.
+9.	**OnFirstD3D9Frame**: This event is raised when the first D3D9 frame is rendered. It is subscribed to the Main_OnFirstD3D9Frame method in the Main class.
+10.	**WaitTick**: This event is raised at regular intervals defined by the WaitTickInterval property. It is subscribed to the Main_WaitTick method in the Main class.
