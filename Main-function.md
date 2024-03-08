@@ -7,21 +7,28 @@ here is an example of Main function, actually this function is constructor of th
 public Main()
 {
     OnlyRaiseKeyEventsWhenInGame = true;
-    flag_init();
-    // Subscribe to script events
+
     Initialized += Main_Initialized;
+
     Uninitialize += Main_Uninitialize;
 
     Tick += Main_Tick;
+
     KeyDown += Main_KeyDown;
+
     ProcessAutomobile += Main_ProcessAutomobile;
+
     ProcessCamera += Main_ProcessCamera;
+
     ScriptCommandReceived += Main_ScriptCommandReceived;
+
     Drawing += Main_Drawing;
+
     OnFirstD3D9Frame += Main_OnFirstD3D9Frame;
 
     // Runs every 3 seconds (3000 milliseconds = 3 seconds)
     WaitTick += Main_WaitTick;
+
     WaitTickInterval = 3000;
 
     RAGE.OnWindowFocusChanged += CGame_OnWindowFocusChanged;
