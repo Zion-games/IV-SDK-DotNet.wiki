@@ -37,7 +37,9 @@ public Main()
 ```
 
 
-1.	**Initialized**: This event is raised when the script is initialized. It is subscribed to the Main_Initialized method in the Main class.
+1.	**Initialized**: 
+This event is raised when the script is initialized. It is subscribed to the Main_Initialized method in the Main class.<br>
+when ever you want set variable, get data, or other things that must run before the script is running this is the place
 2.	**Uninitialize**: This event is raised when the script is about to be uninitialized. It is subscribed to the Main_Uninitialize method in the Main class.
 3.	**Tick**: This event is raised every frame update. It is subscribed to the Main_Tick method in the Main class.
 4.	**KeyDown**: This event is raised when a key is pressed down. It is subscribed to the Main_KeyDown method in the Main class.
