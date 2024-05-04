@@ -10,7 +10,7 @@ so in order to call the functions below you need to call as follow:
 
 1.	`IsConsoleOpen`: A boolean property that indicates whether the console is open or not.
 
-## Methods
+## Functions:
 
 1.	`Open()`: A method that opens the console.
 2.	`Close()`: A method that closes the console.
