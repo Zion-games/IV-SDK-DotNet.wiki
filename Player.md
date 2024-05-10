@@ -19,6 +19,7 @@ a way to get reference to player:
 in order to get a pointer for the player we write the following code:
 
 `IVPed playerPedNEW = IVPed.FromUIntPtr(IVPlayerInfo.FindThePlayerPed());`
+
 it's better to make the playerPedNew as a Global variable and call the pointer in the `Main_Initialized` function.
 .
 #### Health and Armor
