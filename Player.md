@@ -25,3 +25,27 @@ in order to get a pointer for the player we write the following code:
 `float health` -  value between 100 to 200. set the ped health.
 
 `int unk` - unclear yet
+
+
+#### Teleport
+
+in order to teleport any entity in the world we use `Teleport` function.
+
+The Teleport method is used to change the position of an entity in the game world. 
+It has two overloads:
+1. `Teleport(Vector3 v, bool bDontUpdatePhysicsMatrix, bool bImmediately)`: 
+
+newPosition (Vector3): This represents the new position in the game world where the entity will be teleported. It's a 3D vector with x, y, and z coordinates.
+bDontUpdatePhysicsMatrix (bool): If set to true, the physics matrix (which might control things like collision detection and physics simulations) will not be updated after the teleportation.
+bImmediately (bool): If set to true, the teleportation will happen immediately, without any delay or animation. 
+
+Teleport(IVMatrix mat, bool bDontUpdatePhysicsMatrix, bool bImmediately): This method is similar to the first one, but instead of a Vector3 position, it takes an IVMatrix argument mat. This matrix might represent not only the position, but also the rotation and scale of the entity. The other two arguments work the same way as in the first method.
+
+example:
+```
+float x = 0.0f;
+float y = 0.0f;
+float z = 0.0f;
+Vector3 newPosition = new Vector3(x, y, z); // create a new Vector3 with the desired coordinates
+playerPedNEW.Teleport(newPosition, false, true); // teleport the player to the new position
+```
