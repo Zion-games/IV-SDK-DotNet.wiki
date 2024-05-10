@@ -10,6 +10,8 @@ a way to get reference to player:
 `GET_PLAYER_ID()` return uint 
 
 
+
+
 ## Objects to reference the players and the other peds
 
 `IVPed` is the class that contain all the required functions to handel a ped
@@ -17,3 +19,9 @@ a way to get reference to player:
 in order to get a pointer for the player we write the following code:
 
 `IVPed playerPedNEW = IVPed.FromUIntPtr(IVPlayerInfo.FindThePlayerPed());`
+
+`SetHealth(float health, int unk)`
+
+`float health` -  value between 100 to 200. set the ped health.
+
+`int unk` - unclear yet
