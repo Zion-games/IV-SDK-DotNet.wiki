@@ -41,7 +41,7 @@ newPosition (Vector3): This represents the new position in the game world where 
 bDontUpdatePhysicsMatrix (bool): If set to true, the physics matrix (which might control things like collision detection and physics simulations) will not be updated after the teleportation.
 bImmediately (bool): If set to true, the teleportation will happen immediately, without any delay or animation. 
 
-Teleport(IVMatrix mat, bool bDontUpdatePhysicsMatrix, bool bImmediately): This method is similar to the first one, but instead of a Vector3 position, it takes an IVMatrix argument mat. This matrix might represent not only the position, but also the rotation and scale of the entity. The other two arguments work the same way as in the first method.
+2. Teleport(IVMatrix mat, bool bDontUpdatePhysicsMatrix, bool bImmediately): This method is similar to the first one, but instead of a Vector3 position, it takes an IVMatrix argument mat. This matrix might represent not only the position, but also the rotation and scale of the entity. The other two arguments work the same way as in the first method.
 
 example:
 ```
