@@ -20,6 +20,8 @@ in order to get a pointer for the player we write the following code:
 
 `IVPed playerPedNEW = IVPed.FromUIntPtr(IVPlayerInfo.FindThePlayerPed());`
 
+#### Health and Armor
+
 `SetHealth(float health, int unk)`
 
 `float health` -  value between 100 to 200. set the ped health.
