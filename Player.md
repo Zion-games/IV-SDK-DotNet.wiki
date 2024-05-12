@@ -4,12 +4,12 @@ in this section we will cover some basic stuff about how to handle some player c
 
 lets cover some Native methods that will help us with configure the player.
 
-a way to get reference to player:
+a way to get reference to playerID:
 
 `int player = CONVERT_INT_TO_PLAYERINDEX(GET_PLAYER_ID());`
 `GET_PLAYER_ID()` return uint 
 
-The `GET_PLAYER_CHAR` function used to retrieve the character model for a given player. It takes two parameters:
+`GET_PLAYER_CHAR` function used to retrieve the character model for a given player. It takes two parameters:
 
 `playerID`: The index of the player.
 `out playerPed`: A variable where the player character model will be stored.
