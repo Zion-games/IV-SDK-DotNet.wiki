@@ -9,6 +9,17 @@ a way to get reference to player:
 `int player = CONVERT_INT_TO_PLAYERINDEX(GET_PLAYER_ID());`
 `GET_PLAYER_ID()` return uint 
 
+The `GET_PLAYER_CHAR` function used to retrieve the character model for a given player. It takes two parameters:
+
+`playerID`: The index of the player.
+`out playerPed`: A variable where the player character model will be stored.
+This function does not return a value, but instead assigns the player character model to the out playerPed variable.
+
+```
+int playerPed;
+GET_PLAYER_CHAR(playerID, &playerPed);
+// Now playerPed contains the model of the player character
+```
 
 
 
