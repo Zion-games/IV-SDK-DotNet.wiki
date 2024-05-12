@@ -17,11 +17,36 @@ This function does not return a value, but instead assigns the player character 
 
 ```
 int playerPed;
-GET_PLAYER_CHAR(playerID, &playerPed);
+GET_PLAYER_CHAR(playerID, out playerPed);
 // Now playerPed contains the model of the player character
 ```
 
+#### cloths
 
+to change clouth we need the model reference (we got it with `GET_PLAYER_CHAR`)
+
+SET_CHAR_COMPONENT_VARIATION(int playerPed, uint component, uint model, uint textuer);
+
+component - the body part/ component 
+
+
+| Index | Component |
+|-------|-----------|
+| 0     | Head      |
+| 1     | Torso     |
+| 2     | Legs      |
+| 3     | Suse      |
+| 4     | Hands     |
+| 5     | Shoes     |
+| 7     | Hair      |
+| 8     | Sus2      |
+| 9     | Teeth     |
+| 10    | Face      |
+
+
+model - the model variation
+
+Texture - the textuer
 
 ## Objects to reference the players and the other peds
 
